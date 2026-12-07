@@ -456,3 +456,11 @@ p{margin:0}
 @media (max-width:420px){.sv-grid{gap:10px}.sv{padding:14px}}
 @media (max-width:900px){.load span{font-size:14px}}
 @media (max-height:500px) and (orientation:landscape){.load span{font-size:14px}}
+/* Handy-Nachbesserung 07.12.2026: Schrift ≥ 14 px, Live-Karte im Querformat ohne Überlauf */
+@media (max-width:900px),(max-height:500px) and (orientation:landscape){
+  .facts small,small.note,.vers small.note{font-size:14px}
+}
+@media (max-height:500px) and (orientation:landscape){
+  .live-phone .card{left:6px;right:6px;bottom:8px;padding:10px 10px}
+  .live-phone .card b{font-size:14px;line-height:1.25;overflow-wrap:anywhere;hyphens:auto}
+}
